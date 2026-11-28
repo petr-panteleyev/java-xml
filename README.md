@@ -1,7 +1,7 @@
 # Java XML
 
-[![License](https://www.panteleyev.org/badges/license-bsd-2.svg)](LICENSE)
-[![JDK](https://www.panteleyev.org/badges/java-25.svg)](https://jdk.java.net/archive/)
+[![License](badges/license-mit.svg)](LICENSE)
+[![JDK](badges/java-25.svg)](https://jdk.java.net/archive/)
 
 XML wrappers, helpers, and fluent APIs built on top of the Java XML Stream API (StAX / JSR-173).
 
@@ -22,7 +22,7 @@ XML wrappers, helpers, and fluent APIs built on top of the Java XML Stream API (
 <dependency>
     <groupId>org.panteleyev</groupId>
     <artifactId>org-panteleyev-xml</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
 </dependency>
 ```
 

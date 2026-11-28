@@ -1,5 +1,5 @@
-// Copyright © 2026 Petr Panteleyev
-// SPDX-License-Identifier: BSD-2-Clause
+// Copyright (c) Petr Panteleyev
+// SPDX-License-Identifier: MIT
 package org.panteleyev.xml;
 
 import javax.xml.stream.XMLEventReader;
@@ -135,7 +135,6 @@ public class XMLEventReaderWrapper implements AutoCloseable {
         return getElementText().map(Integer::parseInt).orElse(defaultValue);
     }
 
-
     /// Reads the content of a text-only element as long.
     ///
     /// @param defaultValue default value
@@ -160,7 +159,7 @@ public class XMLEventReaderWrapper implements AutoCloseable {
     /// @return value or default value if element text does not exist
     @SuppressWarnings("unchecked")
     public <T> T getElementValue(T defaultValue) {
-        return getElementText().map(text -> (T) stringToValue(defaultValue.getClass(), text, localDateAsEpochDay))
-                .orElse(defaultValue);
+        return getElementText().map(s -> stringToValue((Class<T>) defaultValue.getClass(), s, localDateAsEpochDay)
+                .orElse(defaultValue)).orElse(defaultValue);
     }
 }
